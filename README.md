@@ -21,7 +21,7 @@ This README focuses primarily on `iamnotacoder.py` (the optimizer) and provides 
 
 ## 📑 Table of Contents
 
-1.  [`iamnotacoder.py`: The Code Optimizer 🛠️](#1-iamnotacoderpy-the-code-optimizer-)
+1.  [`iamnotacoder.py`: The Code Optimizer 🛠️](#1-iamnotacoderpy-the-code-optimizer-%EF%B8%8F)
     *   [Overview](#overview)
     *   [Features](#features-optimizer)
     *   [Installation](#installation-optimizer)
@@ -30,7 +30,7 @@ This README focuses primarily on `iamnotacoder.py` (the optimizer) and provides 
     *   [Custom Prompts](#custom-prompts)
     *   [Examples](#examples-optimizer)
     *   [Workflow](#workflow-optimizer)
-2.  [`scraper.py` and `process.py`: The Finder and Orchestrator 🔍⚙️](#ii-scraperpy-and-processpy-the-finder-and-orchestrator-)
+2.  [`scraper.py` and `process.py`: The Finder and Orchestrator 🔍⚙️](#2-scraperpy-and-processpy-the-finder-and-orchestrator-%EF%B8%8F)
     *    [Overview](#overview-1)
     *    [Usage](#usage-scraper-and-process)
 3.  [The Team 🏗️](https://github.com/fabriziosalmi/iamnotacoder/blob/main/docs/theteam.md)
