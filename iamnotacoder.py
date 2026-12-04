@@ -1846,9 +1846,8 @@ def main(
             "pr_url": pr_url,
             "timestamp": datetime.datetime.now().isoformat(),
         }
-        log_dir = os.path.join(
-            "/Users/fab/GitHub/FabGPT", "logs"  # Hardcoded path
-        )
+        # logs/ next to the report, in the working directory (ignored by git).
+        log_dir = os.path.join(os.getcwd(), "logs")
         os.makedirs(log_dir, exist_ok=True)
         log_file_path = os.path.join(log_dir, f"log_{int(time.time())}.json")
         with open(log_file_path, "w", encoding=CONFIG_ENCODING) as log_file:
