@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+type: software
+message: "If you use iamnotacoder in research, benchmarks, or production documentation, please cite it as below."
+title: "iamnotacoder"
+abstract: "AI code generation and improvement"
+authors:
+  - family-names: "Salmi"
+    given-names: "Fabrizio"
+    alias: "fabriziosalmi"
+repository-code: "https://github.com/fabriziosalmi/iamnotacoder"
+url: "https://github.com/fabriziosalmi/iamnotacoder"
+license: "MIT"
+version: "1.1.0"
+date-released: "2025-05-05"
+keywords:
+  - "agentic-ai"
+  - "automation"
+  - "code"
+  - "code-generation"
+  - "code-optimization"
+  - "code-security"
+  - "llm"
+  - "python"
+  - "artificial-intelligence"
+  - "developer-tools"
+  - "cybersecurity"
+  - "security-tooling"
+  - "open-source"
